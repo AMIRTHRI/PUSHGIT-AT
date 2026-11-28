@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+.pushgit_at/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+dist/
+*.egg-info/
